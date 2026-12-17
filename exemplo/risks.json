@@ -1,0 +1,7 @@
+{
+  "smoke": 7,
+  "dust": 4,
+  "ozone": 6,
+  "traffic": 8,
+  "sensitive": true
+}
